@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main() {
+    int r, c, i, j, sum;
+    scanf("%d %d", &r, &c);
+    int a[r][c];
+    for(i = 0; i < r; i++) {
+        sum = 0;
+        for(j = 0; j < c; j++) {
+            scanf("%d", &a[i][j]);
+            sum = sum + a[i][j];
+        }
+        printf("Row %d: %d\n", i + 1, sum);
+    }
+    return 0;
+}
